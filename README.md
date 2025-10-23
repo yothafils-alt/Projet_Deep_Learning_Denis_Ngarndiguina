@@ -6,6 +6,7 @@ Comparaison de classification chien et chat d'un modele entrainé  from scrach e
 ## Objectif
 
 Ce projet vise à réaliser une étude comparative entre l'entraînement d'un réseau neuronal convolutif (CNN) à partir de zéro et l'utilisation d'une approche d'apprentissage par transfert pour la tâche de classification des images en « chat » ou « chien ». L'étude évalue les performances des deux méthodes à l'aide d'indicateurs clés tels que la précision, l'exactitude et le rappel, et analyse leur comportement de convergence ainsi que l'impact des techniques de régularisation et des stratégies d'optimisation.
+
 Environnement
 
 Pour exécuter ce projet, vous devez installer les bibliothèques suivantes :
@@ -17,8 +18,11 @@ Pour exécuter ce projet, vous devez installer les bibliothèques suivantes :
 - `numpy`
 - `matplotlib`
 - `Pillow`
+
 Un GPU est fortement recommandé pour accélérer l'entraînement, en particulier pour l'expérience d'apprentissage par transfert. Le code inclut une vérification de la disponibilité du GPU et l'utilisera s'il est détecté.
+
 Données
+
 L'ensemble de données utilisé pour ce projet est un sous-ensemble de l'ensemble de données populaire Cats vs Dogs.
 - Source : ensemble de données Kaggle Cats and Dogs (un sous-ensemble est utilisé).
 - Format: l'ensemble de données est fourni au format HDF5.
